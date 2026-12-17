@@ -20,6 +20,11 @@ Adapt long-form books, classic literature, chronicles, and folklore into unabrid
 
 ## Hard Laws (Non-Negotiable)
 
+0. **Step 0 Copyright & Source-Type Warning Gate (Pre-Bootstrap):** Before bootstrapping `MANIFEST.md` or adapting any book, novel, or non-fiction text, ALWAYS evaluate global copyright status under the **US/YouTube 70-year post-mortem / pre-1931** standard (oral folklore/myths & classic Thai literature > 50y post-mortem are `public-domain`):
+   - **`public-domain`:** Proceed with full 100% unabridged faithful adaptation.
+   - **`copyrighted-nonfiction-facts` (Modern / Copyrighted Non-Fiction & Science History Books):** **STOP AND WARN THE USER AT STEP 0 BEFORE CREATING `MANIFEST.md`.** Explain clearly that sentence-by-sentence unabridged adaptation of a copyrighted book risks DMCA Copyright Strike on YouTube; recommend reframing as an original fact-anchored channel documentary (rewritten from verified historical facts/science, crediting the book only as Further Reading).
+   - **`copyrighted-fiction` (Modern / Copyrighted Novels & Sci-Fi still within 70 years post-mortem):** **STOP AND WARN THE USER AT STEP 0 BEFORE CREATING `MANIFEST.md`.** Explain Derivative Work / DMCA strike risk on YouTube (even if local 50-year copyright expired while US 70-year protection remains active); recommend switching to a Public Domain work or authoring a 100% original story around the core scientific/philosophical idea.
+   - Proceed with full unabridged adaptation of a modern/copyrighted text **ONLY** if the user explicitly confirms they own commercial adaptation rights/license or strictly intend private non-commercial personal study.
 1. **Source-Driven Length (No Time Cap):** Never force a word limit, minute target, or pacing cut. Let the source dictate final length. Preserve 100% of plot beats, tension, dialogues, verbatim letters/decrees, and quiet foreshadowing.
 2. **Hard Batch Limit (Anti-Compression):** Process **1–2 chapters OR ~1,500–2,500 source words per turn — NEVER more**. Even if the user pastes an entire book or asks for everything in one response due to a deadline, you MUST bootstrap `MANIFEST.md`, execute **ONLY Batch 1**, save files, sync state, and **HARD STOP / YIELD**.
 3. **Anti-Sanitization & Anti-Moralizing:** Preserve all raw, dark, violent, grotesque, or morally ambiguous elements faithfully from the source.
@@ -108,6 +113,7 @@ After completing the current batch's 1–2 chunks, **STOP immediately**. Never s
 
 | Excuse | Reality |
 |---|---|
+| "The user pasted a modern copyrighted book and wants a full unabridged YouTube script right away." | Unabridged adaptation of copyrighted fiction or non-fiction risks Derivative Work / DMCA strikes (US 70-year post-mortem rule). ALWAYS stop and warn the user at Step 0 before bootstrapping `MANIFEST.md`, and offer compliant fact-documentary / original-story / Public Domain paths. |
 | "The user asked for all chapters right now / has a recording deadline." | Adapting 4+ chapters in one turn causes silent compression and ruined audio. Bootstrap `MANIFEST.md`, deliver Batch 1 cleanly, and yield. |
 | "Offering a YouTube YPP-safe version alongside the script is helpful." | Unsolicited censorship violates Anti-Sanitization and Separation of Concerns. Deliver ONE faithful, unfiltered spoken-Thai script. |
 | "Adding `[เว้นจังหวะ]`, `## บทที่`, or Voice Notes helps the narrator." | Any Markdown symbol or bracket tag breaks TTS and fails `check-compression.mjs`. Narration `.txt` contains spoken Thai prose only. |
@@ -118,6 +124,7 @@ After completing the current batch's 1–2 chunks, **STOP immediately**. Never s
 ## Red Flags — STOP Immediately
 
 If you catch yourself doing ANY of these, STOP and fix before saving:
+- Bootstrapping `MANIFEST.md` for a modern or copyrighted book without first warning the user at Step 0.
 - Writing more than 2 chapters or ~2,500 source words in one turn.
 - Typing `#`, `*`, `**`, `---`, `[เว้นจังหวะ]`, `(จบตอน)`, `"แนวทางการพากย์"`, or `"ทางเลือก YPP-Safe"`.
 - Paraphrasing a dialogue or verbatim letter into one summary sentence.
